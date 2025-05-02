@@ -1,0 +1,398 @@
+[
+	{
+		"concessao": "LTT",
+		"nome": "LT 500KV EMBO/UHNP C2",
+		"subestacao_A": "SE EMBO",
+		"subestacao_B": "SE UHNP",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_be4dcd8b_537f_19a8_ccd4_f81d0224aaca",
+		"ponto_potencia_B": "_76a5e321_39ba_80db_d1fe_474aa3c6373e"
+	},
+	{
+		"concessao": "LTT",
+		"nome": "LT 500KV USIM/UHNP",
+		"subestacao_A": "SE USIM",
+		"subestacao_B": "SE UHNP",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_0a8b7ae7_a7a2_0f38_bc29_1071206d1ec5",
+		"ponto_potencia_B": "_f5707131_9ea4_1598_a43e_612aa08aac2b"
+	},
+	{
+		"concessao": "LTT",
+		"nome": "LT 500KV UHNP/ES",
+		"subestacao_A": "SE UHNP",
+		"subestacao_B": "SE ES",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_9ca46202_274d_69ed_fd90_889e527a18f2",
+		"ponto_potencia_B": "_ae88b068_4dc4_91be_d451_db8db5af57f4"
+	},
+	{
+		"concessao": "LTT",
+		"nome": "LT 500KV UHNP/SGTD",
+		"subestacao_A": "SE UHNP",
+		"subestacao_B": "SE SGTD",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_62a8d7df_dfac_c98d_bb91_e24708ff5da1",
+		"ponto_potencia_B": "_d0133640_30f3_3044_4275_0ef91e321b80"
+	},
+	{
+		"concessao": "LTT",
+		"nome": "LT 500KV SGTD/BDPT C2",
+		"subestacao_A": "SE SGTD",
+		"subestacao_B": "SE BDPT",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_31da6e86_7c06_7c42_51ec_9e8d535f0970",
+		"ponto_potencia_B": "_b4bf8dd0_449a_69ce_b1cb_10050c2e5732"
+	},
+	{
+		"concessao": "PATE",
+		"nome": "LT 230KV ORX/JRT C1",
+		"subestacao_A": "SE ORX",
+		"subestacao_B": "SE JRT",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_192bea44_221a_81fe_5d61_f24bcccf61e4",
+		"ponto_potencia_B": "_cec0857d_184e_cf9e_f029_c761dd587d8b"
+	},
+	{
+		"concessao": "PATE",
+		"nome": "LT 230KV ORX/JRT C2",
+		"subestacao_A": "SE ORX",
+		"subestacao_B": "SE JRT",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_eec5de26_db8a_84f5_40dd_23902fe29dcd",
+		"ponto_potencia_B": "_246fafff_c0b5_faea_0145_38dff757322e"
+	},
+	{
+		"concessao": "PATE",
+		"nome": "LT 230KV JRT/PRT C1",
+		"subestacao_A": "SE JRT",
+		"subestacao_B": "SE PRT",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_c5b389b1_77b4_377d_59ba_ce46d2f574e1",
+		"ponto_potencia_B": "_873fe73e_767b_8b0d_f24f_8449db93593c"
+	},
+	{
+		"concessao": "PATE",
+		"nome": "LT 230KV JRT/PRT C2",
+		"subestacao_A": "SE JRT",
+		"subestacao_B": "SE PRT",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_0a4f2280_51fc_2ca1_9aa7_9ddee0ae6ac4",
+		"ponto_potencia_B": "_c1305859_7cb9_b3ff_e135_b2c3b600eda2"
+	},
+	{
+		"concessao": "CANTE",
+		"nome": "LT 500KV ES/FD C1",
+		"subestacao_A": "SE ES",
+		"subestacao_B": "SE FD",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_c9c5c37c_d0cc_4b59_b009_1cec48c08da0",
+		"ponto_potencia_B": "_90bb9e49_af18_910a_7023_63bb5e010262"
+	},
+	{
+		"concessao": "CANTE",
+		"nome": "LT 500KV ES/FD C2",
+		"subestacao_A": "SE ES",
+		"subestacao_B": "SE FD",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_5f0d4e2e_43ac_441b_0f66_b128dd40a4b3",
+		"ponto_potencia_B": "_47b727b7_28ef_ac66_293e_491a10ed98ae"
+	},
+	{
+		"concessao": "IMTE",
+		"nome": "LT 500KV AC/MR",
+		"subestacao_A": "SE AC",
+		"subestacao_B": "SE MR",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_ae3cf856_7b95_e34c_8201_f20188e2ec6b",
+		"ponto_potencia_B": "_4b291d81_465e_bf5d_27df_b9582c9ff5cc"
+	},
+	{
+		"concessao": "VCTE",
+		"nome": "LT 500KV TC/VC C3",
+		"subestacao_A": "SE TC",
+		"subestacao_B": "SE VC",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_53b4959d_00c9_443c_02bd_f22b2486448e",
+		"ponto_potencia_B": "_f83ac237_9f62_8678_4d1d_a17d80de5bd5"
+	},
+	{
+		"concessao": "ENTE",
+		"nome": "LT 230KV MR/ENO",
+		"subestacao_A": "SE MR",
+		"subestacao_B": "SE ENO",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_90a34e1d_050c_c9a6_5a6f_29cd90b8c3b3",
+		"ponto_potencia_B": "_4230f9d1_d15a_8235_1404_106c85dbfbb4"
+	},
+	{
+		"concessao": "LTC",
+		"nome": "LT 230KV ANA/COR2 C1",
+		"subestacao_A": "SE ANA",
+		"subestacao_B": "SE COR2",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_2e2a3952_d8b9_89cc_4960_6665791d730b",
+		"ponto_potencia_B": "_c768cdc3_22a9_1f3a_5616_68d8b80b9540"
+	},
+	{
+		"concessao": "LTC",
+		"nome": "LT 230KV ANA/COR2 C2",
+		"subestacao_A": "SE ANA",
+		"subestacao_B": "SE COR2",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_a57e5bdd_7462_4d56_92d1_548051a730e0",
+		"ponto_potencia_B": "_aa081e9e_2a44_f8ff_b927_ddb8037d6401"
+	},
+	{
+		"concessao": "BTE",
+		"nome": "LT 230KV SI2/ANA",
+		"subestacao_A": "SE SI2",
+		"subestacao_B": "SE ANA",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_24071de8_cae3_554b_a65c_5783b49ba32f",
+		"ponto_potencia_B": "_626a294e_6556_4251_f27d_5d8edd61fbc2"
+	},
+	{
+		"concessao": "BTE",
+		"nome": "LT 230KV SI2/IMB",
+		"subestacao_A": "SE SI2",
+		"subestacao_B": "SE IMB",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_a5e6fba8_85c4_d2a2_76c7_a4c801aceb3b",
+		"ponto_potencia_B": "_c08337ae_b402_ad1c_1f31_7414259b8d6b"
+	},
+	{
+		"concessao": "BTE",
+		"nome": "LT 230KV IMB/CGT",
+		"subestacao_A": "SE IMB",
+		"subestacao_B": "SE CGT",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_7d39c105_e6a8_6bce_7dbf_83d9328d5bb7",
+		"ponto_potencia_B": "_57f10519_3be3_5e38_8e4a_1beb9ef13563"
+	},
+	{
+		"concessao": "BTE",
+		"nome": "LT 230KV CGT/PSO",
+		"subestacao_A": "SE CGT",
+		"subestacao_B": "SE PSO",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_96943aad_cb76_3975_aa7e_4d5efba53fce",
+		"ponto_potencia_B": "_d1eeb571_a672_0606_a9b8_b1c65836e401"
+	},	
+	{
+		"concessao": "BTE",
+		"nome": "LT 230KV PSO/CHP",
+		"subestacao_A": "SE PSO",
+		"subestacao_B": "SE CHP",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_be085c65_6dc1_dffd_bac7_2c940eb40f61",
+		"ponto_potencia_B": "_1eeaf574_1eb9_5609_01f7_af001d1edc3b"
+	},
+	{
+		"concessao": "BTE",
+		"nome": "LT 138KV RBT/SLD",
+		"subestacao_A": "SE RBT",
+		"subestacao_B": "SE SLD",
+		"tensao_nominal": 138000,
+		"ponto_potencia_A": "_9d97d6a2_f311_97b9_412a_9021e021ce57",
+		"ponto_potencia_B": "_fb876896_c981_57a3_c935_fe759f734345"
+	},
+	{
+		"concessao": "BTE",
+		"nome": "LT 138KV SLD/USL",
+		"subestacao_A": "SE SLD",
+		"subestacao_B": "SE USL",
+		"tensao_nominal": 138000,
+		"ponto_potencia_A": "_5a0ee9b4_03d9_ec83_3c77_522f792ee392",
+		"ponto_potencia_B": "_8f3eabb8_da5d_baca_f4f0_24d7b781d6c3"
+	},
+	{
+		"concessao": "BTE",
+		"nome": "LT 138KV SLD/UEL",
+		"subestacao_A": "SE SLD",
+		"subestacao_B": "SE UEL",
+		"tensao_nominal": 138000,
+		"ponto_potencia_A": "_9efe3fa1_d352_17f0_c0c2_f17228bfefc8",
+		"ponto_potencia_B": "_19004481_4642_678c_7faf_913190f1df7d"
+	},
+        { 
+		"concessao": "JTE",
+		"nome": "LT 230KV SM/AQ C2",
+		"subestacao_A": "SE SM",
+		"subestacao_B": "SE AQ",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_ad152610_ec59_2878_51e8_c6be242ee6fa",
+		"ponto_potencia_B": "_2eb773bb_b94a_33f0_60ed_6c32cfbc2904"
+	},
+	{   
+		"concessao": "JTE",
+		"nome": "LT 230KV AQ/JP C2",
+		"subestacao_A": "SE AQ",
+		"subestacao_B": "SE JP",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_ba6c6e51_d792_9fa7_9a53_5f212450377b",
+		"ponto_potencia_B": "_7ac4d019_2a24_fdfd_f41e_94f2c95a04dc"
+	},
+	{   
+		"concessao": "JTE",
+		"nome": "LT 230KV JP/PB C2",
+		"subestacao_A": "SE JP",
+		"subestacao_B": "SE PB",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_83a51278_bde0_2d7e_546e_42466e1e3672",
+		"ponto_potencia_B": "_bf0bf87a_9831_b310_c748_dd833b983220"
+	},
+	{  
+		"concessao": "JTE",
+		"nome": "LT 230KV PB/VN C2",
+		"subestacao_A": "SE PB",
+		"subestacao_B": "SE VN",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_1e03cdb1_463f_0b2a_69a8_195f3b4ba4ce",
+		"ponto_potencia_B": "_adf894bc_982f_2a9f_133a_df1bb55a7022"
+	},
+	{ 
+		"concessao": "JTE",
+		"nome": "LT 230KV VN/JU C1",
+		"subestacao_A": "SE VN",
+		"subestacao_B": "SE JU",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_670a167f_9941_8ae8_6e5a_73fde71f2767",
+		"ponto_potencia_B": "_69b0d29c_9e1f_af90_490d_a74f9b4647d9"
+	},
+	{ 
+		"concessao": "JTE",
+		"nome": "LT 230KV VN/JU C2",
+		"subestacao_A": "SE VN",
+		"subestacao_B": "SE JU",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_83f7b1a4_df3e_ce36_c76b_d70f8cf5b3f4",
+		"ponto_potencia_B": "_3fdb52ee_6988_17af_2354_def78f145690"
+	},
+	{ 
+		"concessao": "CAU",
+		"nome": "LT 230KV CV/CN C2",
+		"subestacao_A": "SE CV",
+		"subestacao_B": "SE CN",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_b0577495_f3cb_2803_d83a_91ed2c28ec81",
+		"ponto_potencia_B": "_ad0fcb20_078c_af46_445c_75546f24fe83"
+	},
+	{ 
+		"concessao": "CAU",
+		"nome": "LT 230KV UM/GA",
+		"subestacao_A": "SE UM",
+		"subestacao_B": "SE GA",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_11ee6b67_d09c_2baf_a7b1_1d902100c627",
+		"ponto_potencia_B": "_d6865a20_bcf7_deca_8821_3881e814759b"
+	},
+	{ 
+		"concessao": "SITE",
+		"nome": "LT 230KV AUD/AUT C1",
+		"subestacao_A": "SE AUD",
+		"subestacao_B": "SE AUT",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_c83c9758_faa4_2dc3_77ae_984b7aa91e7f",
+		"ponto_potencia_B": "_3740a2ff_2feb_a839_93d8_e837c5c715fd"
+	},
+	{ 
+		"concessao": "SITE",
+		"nome": "LT 230KV AUD/AUT C2",
+		"subestacao_A": "SE AUD",
+		"subestacao_B": "SE AUT",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_1bfd7ae0_a460_d2d9_5290_c593e9b9311b",
+		"ponto_potencia_B": "_829aa775_f27e_d705_4368_1ab0a5eb7287"
+	},
+	{
+        	"concessao": "SITE",
+	        "nome": "LT 500KV TID/PBT C1",
+        	"subestacao_A": "SE TID",
+	        "subestacao_B": "SE PBT",
+	        "tensao_nominal": 500000,
+		"ponto_potencia_A": "_c1c82b96_e1c8_888f_38e1_b6f6bb62a06b",
+	        "ponto_potencia_B": "_3bee02c9_542c_3df3_da8d_107f4322e368"
+    	},
+	{
+        	"concessao": "SITE",
+	        "nome": "LT 230KV IBD/TID C1",
+	       "subestacao_A": "SE IBD",
+	        "subestacao_B": "SE TID",
+	        "tensao_nominal": 230000,
+	        "ponto_potencia_A": "_f43294c6_72a2_660d_4094_54e7229c1435",
+	        "ponto_potencia_B": "_0dcb30dc_3f80_4ea4_a2be_092043aeb8b1"
+        },
+	{
+    	        "concessao": "SITE",
+	        "nome": "LT 230KV IBD/TID C2",
+	        "subestacao_A": "SE IBD",
+	        "subestacao_B": "SE TID",
+	        "tensao_nominal": 230000,
+	        "ponto_potencia_A": "_e9af0057_68d4_c677_2588_ac1bc17a408a",
+	        "ponto_potencia_B": "_84a2048f_42bd_6f86_f738_9135e113630d"
+        },
+	{
+		"concessao": "SITE",
+		"nome": "LT 230KV PIR/TST C1",
+		"subestacao_A": "SE PIR",
+		"subestacao_B": "SE TST",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_eead85ce_5537_417f_711b_cad389f625d1",
+		"ponto_potencia_B": "_44bbb705_f0e1_ed48_6a3c_431728a613c7"
+        },
+	{
+    	        "concessao": "SITE",
+	        "nome": "LT 230KV MAR/PIR C2",
+	        "subestacao_A": "SE MAR",
+	        "subestacao_B": "SE PIR",
+	        "tensao_nominal": 230000,
+	        "ponto_potencia_A": "_f9471db6_2e52_4025_ad3f_8197a028d21e",
+        	"ponto_potencia_B": "_33827d36_fff7_1ae3_111f_f5dd09c334c7"
+	},
+	{
+	        "concessao": "SITE",
+        	"nome": "LT 230KV MAR/IBD C2",
+	        "subestacao_A": "SE MAR",
+	        "subestacao_B": "SE IBD",
+        	"tensao_nominal": 230000,
+	        "ponto_potencia_A": "_7bad06ca_ecc9_3a04_ad86_0746a9a3a697",
+	        "ponto_potencia_B": "_01fd4688_660f_e0d2_4032_526a7fe9ee55"
+	},
+	{
+	        "concessao": "CPTE",
+	        "nome": "LT 500KV LOR/CHP C1",
+	        "subestacao_A": "SE LOR",
+        	"subestacao_B": "SE CHP",
+	        "tensao_nominal": 500000,
+	        "ponto_potencia_A": "_36e381fb_8dba_e13a_3455_f4545258f4f5",
+	        "ponto_potencia_B": "_6d44b3fb_0e0a_77ef_66cc_05d732836ead"
+        },
+	{
+	        "concessao": "CPTE",
+    	        "nome": "LT 500KV TJP/LOR C1",
+ 	        "subestacao_A": "SE TJP",
+        	"subestacao_B": "SE LOR",
+	        "tensao_nominal": 500000,
+        	"ponto_potencia_A": "_cdcf8eac_c47b_c563_94f9_500e4ff5625d",
+	        "ponto_potencia_B": "_3a7841c0_0902_e225_8d9c_e53185bfe5c8"
+        },
+	{
+		"concessao": "CTE",
+		"nome": "LT 500KV UHSS/IGU",
+		"subestacao_A": "SE UHSS",
+		"subestacao_B": "SE IGU",
+		"tensao_nominal": 500000,
+		"ponto_potencia_A": "_5d0518c1_eec4_235b_78a7_5e6b9e057573",
+		"ponto_potencia_B": "_a023baa4_20c5_352f_b034_4524d4488dad"
+	},
+	{
+		"concessao": "CTE",
+		"nome": "LT 230KV IGU/BCQ",
+		"subestacao_A": "SE IGU",
+		"subestacao_B": "SE BCQ",
+		"tensao_nominal": 230000,
+		"ponto_potencia_A": "_427b2b28_0d3a_d274_b26f_16af205fcd8b",
+		"ponto_potencia_B": "_ef81be71_beda_a697_916c_07e2b274e75e"
+	}
+]
